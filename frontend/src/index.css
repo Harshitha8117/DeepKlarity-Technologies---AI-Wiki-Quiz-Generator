@@ -1,0 +1,29 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 2rem;
+  background: #f9f9f9;
+}
+
+.app {
+  max-width: 600px;
+  margin: auto;
+}
+
+.input-field {
+  width: 80%;
+  padding: 0.5rem;
+  margin-right: 0.5rem;
+}
+
+.btn {
+  padding: 0.5rem 1rem;
+}
+
+.quiz-question {
+  background: #fff;
+  padding: 1rem;
+  margin: 1rem 0;
+  border-radius: 8px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
